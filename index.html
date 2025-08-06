@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+</head>
+<body style="background-color: gray;">
+	<nav class="navbar navbar-expand-md navbar-dark bg-dark" aria-label="Fourth navbar example">
+		<div class="container-fluid mx-5"> 
+			<a class="navbar-brand" href="#">BeFit</a> 
+			<button class="navbar-toggler mx-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample04" aria-controls="navbarsExample04" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+			<div class="collapse navbar-collapse" id="navbarsExample04">
+				<ul class="navbar-nav ms-auto">
+					<li class="nav-item"> <a class="nav-link active me-5" aria-current="page" href="#reviews">Відгуки</a> </li>
+					<li class="nav-item"> <a class="nav-link active" href="#prices">Ціни</a> 
+				</ul>
+			</div>
+		</div>
+	</nav>
+	<div class="position-relative overflow-hidden p-3 m-md-3 text-center conteiner_baner">
+		<div class="col-md-5 p-lg-5 mx-auto my-1">
+			<h1 class="display-6 fw-normal">Фітнес-клуб</h1>
+			<p class="lead fw-normal">Сучасний клуб для твоїх тренувань! <br> Найновіше обладнання та топ-тренера, які допоможуть вам швидше досягти бажаного результату</p> <a class="btn btn-outline-success" href="#">Записатись</a> 
+		</div>
+		<div class="product-device shadow-sm d-none d-md-block"></div>
+		<div class="product-device product-device-2 shadow-sm d-none d-md-block"></div>
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+    		<div class="carousel-indicators">
+				<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+				<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+				<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+				<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    		</div>
+    		<div class="carousel-inner">
+        		<div class="carousel-item active">
+        			<img src="foto/image-carousel-1.jpg" class="image-carousel" alt="fitness">
+        		</div>
+        		<div class="carousel-item">
+        			<img src="foto/image-carousel-2.jpg" class="image-carousel" alt="training">
+        		</div>
+        		<div class="carousel-item">
+        			<img src="foto/image-carousel-3.jpg" class="image-carousel" alt="pool">
+        		</div>
+        		<div class="carousel-item">
+        			<img src="foto/image-carousel-4.jpg" class="image-carousel" alt="spa">
+        		</div>
+    		</div>
+    		<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        		<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        		<span class="visually-hidden">Previous</span>
+    		</button>
+    		<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        		<span class="carousel-control-next-icon" aria-hidden="true"></span>
+        		<span class="visually-hidden">Next</span>
+    		</button>
+    	</div>
+	</div>
+
+	<section id="prices">
+		<div class="position-relative overflow-hidden p-3 p-md-3 m-md-3 text-center">
+			<div class="col-md-5 p-lg-5 mx-auto my-5">
+				<h1 class="display-6 fw-normal">Ціни</h1>
+				<p class="lead fw-normal">Зроби перший крок для досягнення своєї мети</p>
+			</div>
+			<div class="product-device shadow-sm d-none d-md-block"></div>
+			<div class="product-device product-device-2 shadow-sm d-none d-md-block"></div>
+			<div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+				<div class="col">
+					<div class="card mb-4 rounded-3 shadow-sm">
+						<div class="card-header py-3">
+							<h4 class="my-0 fw-normal">VIP</h4>
+						</div>
+						<div class="card-body">
+							<h1 class="card-title pricing-card-title">5000 грн<small class="text-muted fw-light">/місяць</small></h1>
+							<ul class="list-unstyled mt-3 mb-4">
+								<li>10 індивідуальних тренувань з тренером</li>
+								<li>Безлімітний доступ у басейн</li>
+								<li>Безлімітний доступ у СПА</li>
+								<li>Безлімітний доступ у тренажерний зал</li>
+							</ul> <button type="button" class="w-100 btn btn-lg btn-success">Записатись</button> </div>
+					</div>
+				</div>
+				<div class="col">
+					<div class="card mb-4 rounded-3 shadow-sm">
+						<div class="card-header py-3">
+							<h4 class="my-0 fw-normal">Преміум</h4>
+						</div>
+						<div class="card-body">
+							<h1 class="card-title pricing-card-title">3000 грн<small class="text-muted fw-light">/місяць</small></h1>
+							<ul class="list-unstyled mt-3 mb-4">
+								<li>6 індивідуальних тренування з тренером</li>
+								<li>Безлімітний доступ у басейн</li>
+								<li>Доступ у СПА 4 рази на місяць</li>
+								<li>Безлімітний доступ у тренажерни зал</li>
+							</ul> <button type="button" class="w-100 btn btn-lg btn-success">Записатись</button> </div>
+					</div>
+				</div>
+				<div class="col">
+					<div class="card mb-4 rounded-3 shadow-sm ">
+						<div class="card-header py-3 ">
+							<h4 class="my-0 fw-normal">Максимум</h4>
+						</div>
+						<div class="card-body">
+							<h1 class="card-title pricing-card-title">1500 грн<small class="text-muted fw-light">/місяць</small></h1>
+							<ul class="list-unstyled mt-3 mb-4">
+								<li>2 індивідуальних тренування з тренером</li>
+								<li>Безлімітний доступ у басейн</li>
+								<li>Доступ у СПА 1 раз на місяць</li>
+								<li>Безлімітний доступ у тренажерни зал</li>
+							</ul> <button type="button" class="w-100 btn btn-lg btn-success">Записатись</button> </div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="bg-success m-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center text-white overflow-hidden">
+		<div class="my-3 py-3">
+			<h2 class="display-5">Ви будете бачити результат уже після декількох тренувань! </h2>
+			<p class="lead">Наші фітнес-тренера підберуть для вас найкращу програму тренувань.</p>
+		</div>
+		<div class="bg-dark mx-auto d-flex align-items-center justify-content-center text-white" style="width: 80%; height: 300px; border-radius: 21px 21px 0 0;">
+			<h2 class="display-5">Впевнено прямуй до своєї мети!!!</h2>
+		</div>
+	</div>
+	<br>
+	<section id="reviews">
+		<div class="row position-relative overflow-hidden mx-0">
+			<div class="col-lg-4 text-center"> <img src="foto/foto_5.jpg" class="bd-placeholder-img rounded-circle" width="200" height="240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" focusable="false">
+				<title>Placeholder</title>
+				<rect width="100%" height="100%" fill="#777"></rect>
+				<h2>Ефективні тренування</h2>
+				<p>Вже за місяць видно результат, тренер чудово мотивує. На тренуваннях пропрацьовуємо усі групи м'язів. Впевненими кроками до тіла мрії </p>
+				<p><a class="btn btn-secondary" href="#">Поситання на Інстаграм</a></p>
+			</div>
+			<!-- /.col-lg-4 -->
+			<div class="col-lg-4 text-center"> <img src="foto/foto_3.jpg" class="bd-placeholder-img rounded-circle" width="200" height="240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" focusable="false">
+				<title>Placeholder</title>
+				<rect width="100%" height="100%" fill="#777"></rect>
+				<h2>Я схудла на 10 кг за місяць</h2>
+				<p>Це найкращі та найефективніші тренування, які дають неперевершені результати.</p>
+				<p><a class="btn btn-secondary" href="#">Посилання на Інстаграм</a></p>
+			</div>
+			<!-- /.col-lg-4 -->
+			<div class="col-lg-4 text-center"> <img src="foto/foto_4.jpg" class="bd-placeholder-img rounded-circle" width="200" height="240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" focusable="false">
+				<title>Placeholder</title>
+				<rect width="100%" height="100%" fill="#777"></rect>
+				<h2>Болі у спині зникли</h2>
+				<p>Раніше у мене були часті болі у спині, але тепер це у минулому. Також тренування допомагають мені тримати себе у формі.</p>
+				<p><a class="btn btn-secondary" href="#">Посилання на Інстаграм</a></p>
+			</div>
+			<!-- /.col-lg-4 -->
+		</div>
+	</section>
+	<footer class="container text-center row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top mx-auto">
+			<div class="col mb-3 ps-4">
+				<img class="mb-2 border border-dark" src="foto/img-footer.jpg" alt="" width="44" height="39">
+				<p class="text-dark">© 2022</p>
+			</div>
+			<div class="col mb-3 ps-4">
+				<h5>About</h5>
+				<a href="https://getbootstrap.com/" class="text-decoration-none link-dark">
+					<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+						<path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+					</svg>
+				</a>
+			</div>
+			<div class="col mb-3 ps-4">
+				<ul class="nav flex-column">
+					<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-dark">Team</a></li>
+					<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-dark">Locations</a></li>
+				</ul>
+			</div>
+		
+		</footer>
+
+	<!-- JavaScript Bundle with Popper -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+</body>
+
+</html>
